@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Billinf app Using 2 Frags</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
